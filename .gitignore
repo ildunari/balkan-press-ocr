@@ -1,0 +1,7 @@
+# Large searchable PDFs and release bundles live in GitHub Releases, not Git objects
+*_searchable.pdf
+release-zips/
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
