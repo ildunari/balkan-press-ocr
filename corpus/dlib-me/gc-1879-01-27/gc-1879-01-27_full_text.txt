@@ -1,7 +1,6 @@
-# Glas Crnogorca (Cetinje, Jan 27, 1879 OS — Year VIII, No. 3)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Glas Crnogorca (Cetinje, Jan 27, 1879 OS — Year VIII, No. 3) (dlib.me)
+# Slug: gc-1879-01-27 | Pages: 4 | Models: gemini-helium-high
+# Source: https://www.dlib.me/
 
 ==================== PAGE 1 / 4 ====================
 ГОДИНА VIII. На Цетињу, у суботу 27. јануара 1879. БРОЈ 3.

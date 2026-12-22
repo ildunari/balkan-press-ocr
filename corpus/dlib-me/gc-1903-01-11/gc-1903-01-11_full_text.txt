@@ -1,7 +1,6 @@
-# Glas Crnogorca (Cetinje, Jan 11, 1903 OS — Year XXXII, No. 3)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Glas Crnogorca (Cetinje, Jan 11, 1903 OS — Year XXXII, No. 3) (dlib.me)
+# Slug: gc-1903-01-11 | Pages: 4 | Models: gemini-helium-high
+# Source: https://www.dlib.me/
 
 ==================== PAGE 1 / 4 ====================
 ГОДИНА XXXII. На Цетињу, у Суботу 11 Јануара 1903. БРОЈ 3.

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify-stdlib:
+    name: Strict Corpus Verification (Stdlib Only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify corpus integrity without third-party dependencies
+        run: python3 scripts/verify_corpus.py
+
+  test-suite:
+    name: Regression Tests (ALTO, Spatial/Flow PDF, Triage, QA, Batch, Tamper)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install system PDF tools and Unicode font
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils fonts-dejavu-core
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Run pytest regression suite
+        run: pytest -v tests/

@@ -1,7 +1,6 @@
-# Beogradske novine (Belgrade, Feb 29, 1916 — No. 26)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:NLS_00014_19160229|page:1
-# Pages: 6 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Beogradske novine (Belgrade, Feb 29, 1916 — No. 26) (pretraziva.rs)
+# Slug: bn-1916-02-29 | Pages: 6 | Models: gemini-4-neon-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:NLS_00014_19160229|page:1
 
 ==================== PAGE 1 / 6 ====================
 Izlazi utornikom, četvrtkom i nedjeljom. | CIJENA 4 FILIRA.

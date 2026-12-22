@@ -1,7 +1,6 @@
-# Slobodna misao (Nikšić, Apr 7, 1929 — Year VIII, No. 344)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/
-# Pages: 6 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Slobodna misao (Nikšić, Apr 7, 1929 — Year VIII, No. 344) (dlib.me)
+# Slug: sm-1929-04-07 | Pages: 6 | Models: gemini-helium-high
+# Source: https://www.dlib.me/
 
 ==================== PAGE 1 / 6 ====================
 БРОЈ 344 ГОДИНА VIII. НИКШИЋ, НЕДЕЉА 7 АПРИЛА 1929 ГОД. ПОШТАРИНА ПЛАЋЕНА

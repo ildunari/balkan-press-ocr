@@ -1,7 +1,6 @@
-# Glas Crnogorca (Cetinje, Feb 28, 1915 OS)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/fajlovi/p1ekgcci87phv1qul15v9ujie655.pdf
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Glas Crnogorca (Cetinje, Feb 28, 1915 OS) (dlib.me)
+# Slug: gc-1915-02-28 | Pages: 4 | Models: gemini-4-neon-high
+# Source: https://www.dlib.me/fajlovi/p1ekgcci87phv1qul15v9ujie655.pdf
 
 ==================== PAGE 1 / 4 ====================
 ГОДИНА XLIV | ЦЕТИЊЕ, субота 28. фебруара 1915. | БРОЈ 10.

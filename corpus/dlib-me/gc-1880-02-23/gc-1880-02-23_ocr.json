@@ -103,7 +103,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 17743
+      "baseline_old_ocr_chars": 17743,
+      "normalization_status": "normalized"
     },
     {
       "page": 2,
@@ -219,7 +220,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 18435
+      "baseline_old_ocr_chars": 18435,
+      "normalization_status": "normalized"
     },
     {
       "page": 3,
@@ -326,7 +328,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 17759
+      "baseline_old_ocr_chars": 17759,
+      "normalization_status": "normalized"
     },
     {
       "page": 4,
@@ -509,7 +512,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 15383
+      "baseline_old_ocr_chars": 15383,
+      "normalization_status": "normalized"
     }
   ],
   "stats": [
@@ -585,5 +589,7 @@
       "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 7
     }
-  ]
+  ],
+  "source_url_precision": "issue",
+  "baseline_status": "available"
 }

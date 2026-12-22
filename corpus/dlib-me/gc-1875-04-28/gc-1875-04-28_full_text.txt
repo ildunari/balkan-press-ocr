@@ -1,7 +1,6 @@
-# Glas Crnogorca (Cetinje, Apr 28, 1875 OS)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/fajlovi/p1e9ni8q481ps32vpvrs5ub1npn4.pdf
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Glas Crnogorca (Cetinje, Apr 28, 1875 OS) (dlib.me)
+# Slug: gc-1875-04-28 | Pages: 4 | Models: gemini-helium-high
+# Source: https://www.dlib.me/fajlovi/p1e9ni8q481ps32vpvrs5ub1npn4.pdf
 
 ==================== PAGE 1 / 4 ====================
 ГЛАС ЦРНОГОРЦА НЕДЈЕЉНИ ЛИСТ ЗА ПОЛИТИКУ И КЊИЖЕВНОСТ. БРОЈ 17. НА ЦЕТИЊУ, У ПОНЕЂЕЉНИК 28. АПРИЛА (10. СВИБЊА) 1875. ГОДИНА III. (V.) „ГЛАС ЦРНОГОРЦА“ излази један пут неђељом. Стаје: за ЦРНУ ГОРУ и АУСТРО-УГАРСКУ год. ф. 6; по год. 3; четврт год. ф. 1. 50. н. За СРБИЈУ год. ф. 7; по г. ф. 3. 50.; четврт ф. 1. 75. н; За све друге земље год. ф. 8. по год. ф. 4.; четврт год. ф. 2. За огласе плаћа се за ред 5 новчића. Претплата и све наруџбине шаљу се администрацији, а дописи уредништву на Цетиње.

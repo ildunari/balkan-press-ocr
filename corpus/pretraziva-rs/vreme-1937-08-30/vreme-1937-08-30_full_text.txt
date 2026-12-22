@@ -1,7 +1,6 @@
-# Vreme (Belgrade, Aug 30, 1937)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00043_19370830|page:1
-# Pages: 12 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Vreme (Belgrade, Aug 30, 1937) (pretraziva.rs)
+# Slug: vreme-1937-08-30 | Pages: 12 | Models: gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00043_19370830|page:1
 
 ==================== PAGE 1 / 12 ====================
 ПОШТАРИНА ПЛАЋЕНА У ГОТОВУ

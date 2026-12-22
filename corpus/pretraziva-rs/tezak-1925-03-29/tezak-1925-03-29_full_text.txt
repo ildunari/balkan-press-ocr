@@ -1,7 +1,6 @@
-# Težak (Belgrade, Mar 29, 1925 — No. 13)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00021_19250329|page:1
-# Pages: 8 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Težak (Belgrade, Mar 29, 1925 — No. 13) (pretraziva.rs)
+# Slug: tezak-1925-03-29 | Pages: 8 | Models: gemini-4-neon-high, gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00021_19250329|page:1
 
 ==================== PAGE 1 / 8 ====================
 ИЗЛАЗИ СВАКЕ НЕДЕЉЕ — ПРЕТПЛАТА И РУКОПИСИ упућују се Српском пољопривредном друштву у Београду — Претплату примају и све поште — На основу највишег решења од априла 1869. г. преписку друштвену носи пошта бесплатно — ЦЕНА ОГЛАСИМА ПО ТАКСИ

@@ -1,7 +1,6 @@
-# Pravda (Thessaloniki, Dec 15, 1917 — No. 312)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19171215|page:1
-# Pages: 2 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Pravda (Thessaloniki, Dec 15, 1917 — No. 312) (pretraziva.rs)
+# Slug: pravda-1917-12-15 | Pages: 2 | Models: gemini-4-neon-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19171215|page:1
 
 ==================== PAGE 1 / 2 ====================
 Број 312. | СОЛУН. ПЕТАК 15. ДЕЦЕМБРА 1917. | Година XIII

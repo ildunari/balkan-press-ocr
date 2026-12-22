@@ -1,7 +1,6 @@
-# Beogradske novine (Belgrade, Feb 4, 1917)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:NLS_00014_19170204|page:1
-# Pages: 6 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Beogradske novine (Belgrade, Feb 4, 1917) (pretraziva.rs)
+# Slug: bn-1917-02-04 | Pages: 6 | Models: gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:NLS_00014_19170204|page:1
 
 ==================== PAGE 1 / 6 ====================
 Beogradske Novine

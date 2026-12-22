@@ -1,8 +1,8 @@
 # Data Schema (v1.1) & File Formats
 
 Every issue in this repository is delivered in synchronized plain-text, structured
-JSON, and searchable Unicode PDF formats, backed by strict automated verification in
-[`scripts/verify_corpus.py`](../scripts/verify_corpus.py).
+JSON, and searchable Unicode PDF formats, backed by strict stdlib-only automated
+verification in [`scripts/verify_corpus.py`](../scripts/verify_corpus.py).
 
 ---
 
@@ -30,9 +30,10 @@ Slugs follow `<publication>-<YYYY>-<MM>-<DD>` based on the printed masthead date
 
 - **Encoding:** UTF-8 (no BOM), LF line endings.
 - **Contents:** Metadata header lines (`# ...`), explicit page delimiters
-  (`==================== PAGE N / TOTAL ====================`), and clean
-  column-ordered `text_normalized` text (or `[Blank verso page]` for genuine blank
-  verso pages such as `tezak-1911-09-30` page 10).
+  (`==================== PAGE N / TOTAL ====================`), and exact
+  per-page `text_normalized` content (or `[Blank verso page]` for genuine blank
+  verso pages such as `tezak-1911-09-30` page 10), verified page-by-page against
+  `<slug>_ocr.json` with zero truncation tolerance.
 
 ---
 
@@ -49,6 +50,8 @@ Slugs follow `<publication>-<YYYY>-<MM>-<DD>` based on the printed masthead date
   "script": "Serbian Cyrillic",
   "script_iso": "Cyrl",
   "source_url": "https://www.dlib.me/fajlovi/p1gnhkftme1nui17h5hgk18pqca35.pdf",
+  "source_url_precision": "issue",
+  "baseline_status": "available",
   "page_count": 6,
   "text_pages": 6,
   "blank_pages": 0,
@@ -56,13 +59,14 @@ Slugs follow `<publication>-<YYYY>-<MM>-<DD>` based on the printed masthead date
     {
       "page": 1,
       "page_status": "text",
+      "normalization_status": "verbatim_passthrough",
       "model": "gemini-helium-high",
       "script": "Serbian Cyrillic",
       "script_iso": "Cyrl",
       "columns": 5,
       "headings": ["Питање овогодишњег извоза"],
       "text_verbatim": "Original diplomatic transcription...",
-      "text_normalized": "Dehyphenated, dialect-faithful searchable text...",
+      "text_normalized": "Original diplomatic transcription...",
       "full_text_cyrillic": "(backward-compatible alias of text_verbatim)",
       "normalized_cyrillic": "(backward-compatible alias of text_normalized)",
       "named_entities": {
@@ -104,16 +108,19 @@ Slugs follow `<publication>-<YYYY>-<MM>-<DD>` based on the printed masthead date
 ### Key Schema `1.1` Guarantees
 - **`script_iso`:** Standard ISO 15924 code (`Cyrl`, `Latn`, or `Zyyy` for blank
   pages), verified directly against the Unicode code points in the page text.
+- **`normalization_status`:** Explicitly marks `"normalized"`,
+  `"verbatim_passthrough"` (when `text_normalized == text_verbatim`, e.g., on
+  `bn-1916-02-29`, `gc-1890-03-18`, `sm-1933-08-06`), or `"blank_verso"`.
 - **`baseline_status`:** Explicitly distinguishes `"available"` (legacy text
   present), `"confirmed_empty"` (verified 0-byte PDF text layer on `gc-1875-04-28`),
   and `"not_audited"` (Belgrade `pretraziva.rs` issues where live baseline was not
   audited programmatically).
-- **`notable_ocr_fixes`:** Every entry is a uniform JSON object (never mixed raw
-  strings and dicts).
-- **Entity count distinction:** `stats/catalog.json` reports both
-  `sum_issue_unique_people` (sum of deduplicated lists per issue) and
-  `sum_page_people_entries` (raw page-level list length) so neither is mistaken for
-  verified entity mentions.
+- **`source_url_precision`:** Distinguishes `"issue"` (direct issue/PDF URL) from
+  `"portal_only"` (the 8 Wave 3 `dlib.me` issues whose direct viewer-session PDF
+  hash URL was not captured during acquisition).
+- **`notable_ocr_fixes`:** Every entry is a uniform JSON object; `verify_corpus.py`
+  enforces exact multiset equality between `stats/notable_fixes.json` and the union
+  of all 40 issue JSONs.
 
 ---
 
@@ -122,14 +129,16 @@ Slugs follow `<publication>-<YYYY>-<MM>-<DD>` based on the printed masthead date
 Published as direct ZIP assets on [GitHub Releases](https://github.com/ildunari/balkan-press-ocr/releases/latest)
 and built with [`scripts/export_pdf.py`](../scripts/export_pdf.py):
 
-- **Image layer:** 150 DPI archival JPEG (~1,650 px tall) — intended for compact
-  distribution, not master archival preservation.
-- **Text layer:** Synthetic **page-level** invisible `DejaVuSans` Unicode text
-  overlay (`PDF TextRenderMode 3`), wrapped on whole words and binary-searched to
-  fit inside 24-pt page margins with **~100% `pdftotext` extraction recovery** and
-  **0 out-of-bounds words**.
-- **Spatial limitation:** Because this layer is page-level (not word-coordinate
-  positioned), it enables reliable desktop `Ctrl+F` and full-text extraction, **not**
-  in-place hit highlighting on scanned words. For word-level viewer highlighting
-  (e.g. `Bnl Viewer` / Apache Solr), see [`scripts/align_alto.py`](../scripts/align_alto.py)
-  and [`docs/CONTRIBUTING_BACK.md`](CONTRIBUTING_BACK.md).
+- **Image layer:** Compact derivative JPEGs (~150 DPI, longest side capped at
+  ~1,650–2,000 px in Wave 1 and ~1,800–2,600 px working scans in Tier 2 / Wave 3) —
+  intended for lightweight archival sharing, not master preservation.
+- **Released `flow` text layer:** Synthetic **page-level** invisible `DejaVuSans`
+  Unicode text overlay (`PDF TextRenderMode 3`), reflowed with hyphen-attached
+  whole-word wrapping and floorless binary search inside 24-pt margins. Passes
+  **312/312 exact ordered whitespace-token parity** across Poppler `default`,
+  `-raw`, and `-layout` modes with **0 out-of-bounds words**.
+- **Optional `spatial` mode (`export_pdf.py --build-from-alto`):** When real ALTO
+  XML or hOCR word bounding boxes are available, places invisible text directly onto
+  measured word boxes with font height and horizontal scaling (`Tz`) rather than
+  synthetic flow lines. For in-place viewer highlighting in `Bnl Viewer` / Solr,
+  prefer [`scripts/alto_rewrite.py`](../scripts/alto_rewrite.py).

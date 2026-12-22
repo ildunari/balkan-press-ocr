@@ -1,7 +1,6 @@
-# Glas Crnogorca (Cetinje, Mar 18, 1890 OS — Year XIX, No. 12)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/fajlovi/p1eita3svf10qq1bsu625l5i1nq45.pdf
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Glas Crnogorca (Cetinje, Mar 18, 1890 OS — Year XIX, No. 12) (dlib.me)
+# Slug: gc-1890-03-18 | Pages: 4 | Models: gemini-4-neon-high
+# Source: https://www.dlib.me/fajlovi/p1eita3svf10qq1bsu625l5i1nq45.pdf
 
 ==================== PAGE 1 / 4 ====================
 ГОДИНА XIX. | НА ЦЕТИЊУ, У НЕДЈЕЉУ, 18 МАРТА 1890. | БРОЈ 12.

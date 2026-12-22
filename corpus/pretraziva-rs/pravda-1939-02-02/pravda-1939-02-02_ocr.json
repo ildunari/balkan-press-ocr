@@ -165,7 +165,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 2,
@@ -290,7 +291,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 3,
@@ -473,7 +475,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 4,
@@ -700,7 +703,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 5,
@@ -782,7 +786,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 6,
@@ -919,7 +924,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 7,
@@ -1035,7 +1041,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 8,
@@ -1288,7 +1295,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 9,
@@ -1441,7 +1449,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 10,
@@ -1511,7 +1520,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 11,
@@ -1692,7 +1702,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 12,
@@ -1858,7 +1869,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 13,
@@ -1976,7 +1988,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 14,
@@ -2084,7 +2097,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 15,
@@ -2175,7 +2189,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 16,
@@ -2375,7 +2390,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 17,
@@ -2426,7 +2442,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 18,
@@ -2490,7 +2507,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 19,
@@ -2544,7 +2562,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 20,
@@ -2626,7 +2645,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 21,
@@ -2805,7 +2825,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 22,
@@ -2908,7 +2929,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 23,
@@ -3042,7 +3064,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 24,
@@ -3089,7 +3112,8 @@
       },
       "notable_ocr_fixes": [],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     }
   ],
   "stats": [
@@ -3525,5 +3549,7 @@
       "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 0
     }
-  ]
+  ],
+  "source_url_precision": "issue",
+  "baseline_status": "not_audited"
 }

@@ -106,12 +106,13 @@
       "notable_ocr_fixes": [
         {
           "old": "28. fepruara. / iserpili / zaključili mir",
-          "fixed": "28. фебруара / исцрпили / закључити мир",
-          "note": "Original 1916 typesetting errors faithfully preserved in original text and normalized in normalized_cyrillic."
+          "fixed": "28. fepruara. / iserpili / zaključili mir",
+          "note": "Original 1916 Latin typesetting variants preserved verbatim; page retained in native Latin without forced transliteration."
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 2,
@@ -187,12 +188,13 @@
       "notable_ocr_fixes": [
         {
           "old": "šaspoloženju / za k jim / postoju / snabdevenu su",
-          "fixed": "расположењу / за којим / постају / снабдевене су",
-          "note": "Original 1916 typesetting errors faithfully preserved in original text and normalized in normalized_cyrillic."
+          "fixed": "šaspoloženju / za k jim / postoju / snabdevenu su",
+          "note": "Original 1916 Latin typesetting variants preserved verbatim; page retained in native Latin without forced transliteration."
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 3,
@@ -363,12 +365,13 @@
       "notable_ocr_fixes": [
         {
           "old": "o. valjevki / o. smedeievski / prikl učilo / Bosegger / glavoboblje",
-          "fixed": "о. ваљевски / о. смедеревски / прикључило / Rosegger / главобоље",
-          "note": "Original 1916 typesetting errors faithfully preserved in original text and normalized in normalized_cyrillic."
+          "fixed": "o. valjevki / o. smedeievski / prikl učilo / Bosegger / glavoboblje",
+          "note": "Original 1916 Latin typesetting variants preserved verbatim; page retained in native Latin without forced transliteration."
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 4,
@@ -459,12 +462,13 @@
       "notable_ocr_fixes": [
         {
           "old": "vidjedi / Francnske / otppor / Vindobeneusis / droits d'ostrois",
-          "fixed": "видјети / Француске / отпор / Vindobonensis / droits d'octroi",
-          "note": "Original 1916 typesetting errors faithfully preserved in original text and normalized in normalized_cyrillic."
+          "fixed": "vidjedi / Francnske / otppor / Vindobeneusis / droits d'ostrois",
+          "note": "Original 1916 Latin typesetting variants preserved verbatim; page retained in native Latin without forced transliteration."
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 5,
@@ -591,12 +595,13 @@
       "notable_ocr_fixes": [
         {
           "old": "čpanske posade / Hjemci / zvaničntm / steampship / Raubitsckek / širevi / treparirana",
-          "fixed": "шпанске посаде / Немци / званичним / Steamship / Raubitschek / чиреви / трепанирана",
-          "note": "Original 1916 typesetting errors faithfully preserved in original text and normalized in normalized_cyrillic."
+          "fixed": "čpanske posade / Hjemci / zvaničntm / steampship / Raubitsckek / širevi / treparirana",
+          "note": "Original 1916 Latin typesetting variants preserved verbatim; page retained in native Latin without forced transliteration."
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 6,
@@ -757,12 +762,13 @@
       "notable_ocr_fixes": [
         {
           "old": "uvogjeuje / svršlti / preseiila / nanradu / dijve / Benedtktu",
-          "fixed": "увођење / свршити / преселила / награду / двије / Бенедикту",
-          "note": "Original 1916 typesetting errors faithfully preserved in original text and normalized in normalized_cyrillic."
+          "fixed": "uvogjeuje / svršlti / preseiila / nanradu / dijve / Benedtktu",
+          "note": "Original 1916 Latin typesetting variants preserved verbatim; page retained in native Latin without forced transliteration."
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "verbatim_passthrough"
     }
   ],
   "stats": [
@@ -874,5 +880,7 @@
       "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 1
     }
-  ]
+  ],
+  "source_url_precision": "issue",
+  "baseline_status": "not_audited"
 }

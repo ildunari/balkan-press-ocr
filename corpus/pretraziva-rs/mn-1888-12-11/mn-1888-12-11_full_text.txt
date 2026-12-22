@@ -1,7 +1,6 @@
-# Male novine (Belgrade, Dec 11, 1888)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00031_18881211|page:1
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Male novine (Belgrade, Dec 11, 1888) (pretraziva.rs)
+# Slug: mn-1888-12-11 | Pages: 4 | Models: gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00031_18881211|page:1
 
 ==================== PAGE 1 / 4 ====================
 БРОЈ 249 | Београд, Недеља, 11. децембра 1888. | ГОДИНА I.

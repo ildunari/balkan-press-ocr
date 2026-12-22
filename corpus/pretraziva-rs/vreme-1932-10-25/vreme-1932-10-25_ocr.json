@@ -132,7 +132,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 2,
@@ -343,7 +344,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 3,
@@ -467,7 +469,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 4,
@@ -606,7 +609,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 5,
@@ -790,7 +794,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 6,
@@ -982,7 +987,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 7,
@@ -1252,7 +1258,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 8,
@@ -1479,7 +1486,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 9,
@@ -1601,7 +1609,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 10,
@@ -1753,7 +1762,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     }
   ],
   "stats": [
@@ -1937,5 +1947,7 @@
       "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 2
     }
-  ]
+  ],
+  "source_url_precision": "issue",
+  "baseline_status": "not_audited"
 }

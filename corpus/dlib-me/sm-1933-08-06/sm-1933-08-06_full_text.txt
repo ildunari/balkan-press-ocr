@@ -1,7 +1,6 @@
-# Slobodna misao (Nikšić, Aug 6, 1933 — No. 29)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/fajlovi/p1gnhkftme1nui17h5hgk18pqca35.pdf
-# Pages: 6 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Slobodna misao (Nikšić, Aug 6, 1933 — No. 29) (dlib.me)
+# Slug: sm-1933-08-06 | Pages: 6 | Models: gemini-helium-high
+# Source: https://www.dlib.me/fajlovi/p1gnhkftme1nui17h5hgk18pqca35.pdf
 
 ==================== PAGE 1 / 6 ====================
 БРОЈ 29 ГОДИНА XII

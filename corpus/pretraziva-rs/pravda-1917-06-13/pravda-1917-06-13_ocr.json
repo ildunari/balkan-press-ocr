@@ -395,7 +395,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 2,
@@ -780,7 +781,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     }
   ],
   "stats": [
@@ -820,5 +822,7 @@
       "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 8
     }
-  ]
+  ],
+  "source_url_precision": "issue",
+  "baseline_status": "not_audited"
 }

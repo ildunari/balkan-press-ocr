@@ -1,7 +1,6 @@
-# Slobodna misao (Nikšić, Sep 25, 1922 — Year I, No. 2)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Slobodna misao (Nikšić, Sep 25, 1922 — Year I, No. 2) (dlib.me)
+# Slug: sm-1922-09-25 | Pages: 4 | Models: gemini-helium-high
+# Source: https://www.dlib.me/
 
 ==================== PAGE 1 / 4 ====================
 Број 2. Год. I. НИКШИЋ, понедеоник 25. септембра 1922. Поштарина плаћена у готову.

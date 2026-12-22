@@ -1,7 +1,6 @@
-# Pravda (Belgrade, Oct 25, 1932)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19321025|page:1
-# Pages: 16 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Pravda (Belgrade, Oct 25, 1932) (pretraziva.rs)
+# Slug: pravda-1932-10-25 | Pages: 16 | Models: gemini-4-neon-high, gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19321025|page:1
 
 ==================== PAGE 1 / 16 ====================
 ПОШТАРИНА ПЛАЋЕНА У ГОТОВУ

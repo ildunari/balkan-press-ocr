@@ -209,7 +209,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 10374
+      "baseline_old_ocr_chars": 10374,
+      "normalization_status": "normalized"
     },
     {
       "page": 2,
@@ -375,7 +376,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 16580
+      "baseline_old_ocr_chars": 16580,
+      "normalization_status": "normalized"
     },
     {
       "page": 3,
@@ -491,14 +493,15 @@
           "note": "Verified monastery/clergy: 'Ћелију и Ждребаник', 'Исаију Лумовића' (broken across lines in old OCR)"
         },
         {
-          "note": "Verified theater surname hit: 'г. г. Стевановић, Петровић и Љ. Таминџић'"
+          "note": "Verified theater notice names: 'г. г. Стевановић, Петровић и Љ. Таминџић'"
         },
         {
           "note": "Garbled 'гимазијска' -> 'гимназијска'; 'Мнтрофану' -> 'Митрофану'; 'ГЕ-Вучковићу' -> 'П. Вучковићу'"
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 17475
+      "baseline_old_ocr_chars": 17475,
+      "normalization_status": "normalized"
     },
     {
       "page": 4,
@@ -721,7 +724,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 11280
+      "baseline_old_ocr_chars": 11280,
+      "normalization_status": "normalized"
     },
     {
       "page": 5,
@@ -910,7 +914,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 17130
+      "baseline_old_ocr_chars": 17130,
+      "normalization_status": "normalized"
     },
     {
       "page": 6,
@@ -1079,11 +1084,12 @@
           "note": "Garbled 'Ј- МАРКА И. ОСТО.ЈИЋА' -> '† МАРКА И. ОСТОЈИЋА'; 'Луходољанима' -> 'Глуходољанима'"
         },
         {
-          "note": "Verified Piper-surname hit: 'Станица В. Пипер' (Цетиње, 18. маја 1910.)"
+          "note": "Verified personal name in Cetinje notice: 'Станица В. Пипер' (Цетиње, 18. маја 1910.)"
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 10962
+      "baseline_old_ocr_chars": 10962,
+      "normalization_status": "normalized"
     }
   ],
   "stats": [
@@ -1195,5 +1201,7 @@
       "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 8
     }
-  ]
+  ],
+  "source_url_precision": "portal_only",
+  "baseline_status": "available"
 }

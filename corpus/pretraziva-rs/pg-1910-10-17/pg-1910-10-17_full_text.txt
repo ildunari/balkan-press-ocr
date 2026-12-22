@@ -1,7 +1,6 @@
-# Policijski glasnik (Belgrade, Oct 17, 1910 — No. 39)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00011_19101017|page:1
-# Pages: 8 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Policijski glasnik (Belgrade, Oct 17, 1910 — No. 39) (pretraziva.rs)
+# Slug: pg-1910-10-17 | Pages: 8 | Models: gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00011_19101017|page:1
 
 ==================== PAGE 1 / 8 ====================
 БРОЈ 39.    У БЕОГРАДУ, НЕДЕЉА 17. ОКТОБРА 1910.    ГОДИНА VI

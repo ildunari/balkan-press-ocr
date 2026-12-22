@@ -1,0 +1,11 @@
+# Core corpus verification (`python3 scripts/verify_corpus.py`), ALTO byte-patching,
+# triage, QA sampling/evaluation, cost modeling, and Batch runner checkpointing
+# require Python 3.10+ stdlib ONLY (zero third-party runtime dependencies).
+#
+# Optional packages for fast C++ Levenshtein, searchable PDF generation/verification,
+# and running the regression test suite:
+Pillow>=10.0.0
+pypdf>=5.0.0
+reportlab>=4.0.0
+rapidfuzz>=3.9.0
+pytest>=8.0.0

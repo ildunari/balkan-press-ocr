@@ -1,7 +1,6 @@
-# Pravda (Belgrade, Mar 9, 1908 — No. 68)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19080309|page:1
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Pravda (Belgrade, Mar 9, 1908 — No. 68) (pretraziva.rs)
+# Slug: pravda-1908-03-09 | Pages: 4 | Models: gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19080309|page:1
 
 ==================== PAGE 1 / 4 ====================
 ПРАВДА

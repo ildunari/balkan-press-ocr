@@ -1,7 +1,6 @@
-# Vreme (Belgrade, Oct 25, 1932)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00043_19321025|page:1
-# Pages: 10 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Vreme (Belgrade, Oct 25, 1932) (pretraziva.rs)
+# Slug: vreme-1932-10-25 | Pages: 10 | Models: gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00043_19321025|page:1
 
 ==================== PAGE 1 / 10 ====================
 Уторак 25. октобра 1932. г.

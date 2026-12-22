@@ -1,7 +1,6 @@
-# Slobodna misao (Nikšić, Jan 19, 1936 — No. 3)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/fajlovi/p1gp7o339g1t9mgd055bjkuh4d5.pdf
-# Pages: 6 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Slobodna misao (Nikšić, Jan 19, 1936 — No. 3) (dlib.me)
+# Slug: sm-1936-01-19 | Pages: 6 | Models: gemini-4-neon-high
+# Source: https://www.dlib.me/fajlovi/p1gp7o339g1t9mgd055bjkuh4d5.pdf
 
 ==================== PAGE 1 / 6 ====================
 БРОЈ 3 ГОДИНА XV

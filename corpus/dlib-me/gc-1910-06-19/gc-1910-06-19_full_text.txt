@@ -1,7 +1,6 @@
-# Glas Crnogorca (Cetinje, Jun 19, 1910 OS — Year XXXIX, No. 27)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/
-# Pages: 6 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Glas Crnogorca (Cetinje, Jun 19, 1910 OS — Year XXXIX, No. 27) (dlib.me)
+# Slug: gc-1910-06-19 | Pages: 6 | Models: gemini-helium-high
+# Source: https://www.dlib.me/
 
 ==================== PAGE 1 / 6 ====================
 ГОДИНА XXXIX.   ЦЕТИЊЕ, у суботу 19. јуна 1910.   БРОЈ 27

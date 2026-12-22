@@ -1,7 +1,6 @@
-# Vreme (Belgrade, May 26, 1925)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00043_19250526|page:1
-# Pages: 8 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Vreme (Belgrade, May 26, 1925) (pretraziva.rs)
+# Slug: vreme-1925-05-26 | Pages: 8 | Models: gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00043_19250526|page:1
 
 ==================== PAGE 1 / 8 ====================
 УТОРАК, 26. МАЈА 1925

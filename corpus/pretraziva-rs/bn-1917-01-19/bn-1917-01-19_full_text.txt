@@ -1,7 +1,6 @@
-# Beogradske novine (Belgrade, Jan 19, 1917 — Year III, No. 17)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:NLS_00014_19170119|page:1
-# Pages: 8 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Beogradske novine (Belgrade, Jan 19, 1917 — Year III, No. 17) (pretraziva.rs)
+# Slug: bn-1917-01-19 | Pages: 8 | Models: gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:NLS_00014_19170119|page:1
 
 ==================== PAGE 1 / 8 ====================
 Beogradske Novine

@@ -1,7 +1,6 @@
-# Pravda (Belgrade, Feb 22, 1933 — No. 10,162)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19330222|page:1
-# Pages: 16 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Pravda (Belgrade, Feb 22, 1933 — No. 10,162) (pretraziva.rs)
+# Slug: pravda-1933-02-22 | Pages: 16 | Models: gemini-4-neon-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19330222|page:1
 
 ==================== PAGE 1 / 16 ====================
 ПОШТАРИНА ПЛАЋЕНА У ГОТОВУ | ЦЕНА 1 ДИНАР

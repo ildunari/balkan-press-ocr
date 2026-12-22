@@ -135,7 +135,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 13915
+      "baseline_old_ocr_chars": 13915,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 2,
@@ -317,7 +318,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 16290
+      "baseline_old_ocr_chars": 16290,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 3,
@@ -492,7 +494,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 17514
+      "baseline_old_ocr_chars": 17514,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 4,
@@ -712,7 +715,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 19304
+      "baseline_old_ocr_chars": 19304,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 5,
@@ -943,7 +947,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 16847
+      "baseline_old_ocr_chars": 16847,
+      "normalization_status": "verbatim_passthrough"
     },
     {
       "page": 6,
@@ -1112,7 +1117,8 @@
         }
       ],
       "baseline_status": "available",
-      "baseline_old_ocr_chars": 5427
+      "baseline_old_ocr_chars": 5427,
+      "normalization_status": "verbatim_passthrough"
     }
   ],
   "stats": [
@@ -1224,5 +1230,7 @@
       "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 9
     }
-  ]
+  ],
+  "source_url_precision": "issue",
+  "baseline_status": "available"
 }

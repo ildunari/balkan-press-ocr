@@ -1,7 +1,6 @@
-# Pravda (Belgrade, Feb 2, 1939 — No. 12,295)
-# Institution: pretraziva.rs
-# Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19390202|page:1
-# Pages: 24 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Pravda (Belgrade, Feb 2, 1939 — No. 12,295) (pretraziva.rs)
+# Slug: pravda-1939-02-02 | Pages: 24 | Models: gemini-4-neon-high, gemini-helium-high
+# Source: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19390202|page:1
 
 ==================== PAGE 1 / 24 ====================
 [Архивска ознака: VII-21]

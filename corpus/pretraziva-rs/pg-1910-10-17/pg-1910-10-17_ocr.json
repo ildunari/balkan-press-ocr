@@ -90,7 +90,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 2,
@@ -163,7 +164,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 3,
@@ -226,7 +228,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 4,
@@ -278,7 +281,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 5,
@@ -353,7 +357,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 6,
@@ -414,7 +419,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 7,
@@ -476,7 +482,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     },
     {
       "page": 8,
@@ -599,7 +606,8 @@
         }
       ],
       "baseline_status": "not_audited",
-      "baseline_old_ocr_chars": null
+      "baseline_old_ocr_chars": null,
+      "normalization_status": "normalized"
     }
   ],
   "stats": [
@@ -627,7 +635,7 @@
       "old_chars": null,
       "new_chars": 8286,
       "old_words": null,
-      "new_words": 1398,
+      "new_words": 1399,
       "char_edits": null,
       "word_edits": null,
       "char_disagreement": null,
@@ -663,7 +671,7 @@
       "old_chars": null,
       "new_chars": 7893,
       "old_words": null,
-      "new_words": 1237,
+      "new_words": 1238,
       "char_edits": null,
       "word_edits": null,
       "char_disagreement": null,
@@ -747,5 +755,7 @@
       "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 4
     }
-  ]
+  ],
+  "source_url_precision": "issue",
+  "baseline_status": "not_audited"
 }

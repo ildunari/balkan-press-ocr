@@ -1,7 +1,6 @@
-# Glas Crnogorca (Cetinje, Feb 23, 1880 OS)
-# Institution: dlib.me
-# Source URL: https://www.dlib.me/fajlovi/p1e9ng6len1fs51c7piq1d7k5q24.pdf
-# Pages: 4 (Schema v1.1 — Full-issue Multimodal Vision OCR)
+# Glas Crnogorca (Cetinje, Feb 23, 1880 OS) (dlib.me)
+# Slug: gc-1880-02-23 | Pages: 4 | Models: gemini-4-neon-high
+# Source: https://www.dlib.me/fajlovi/p1e9ng6len1fs51c7piq1d7k5q24.pdf
 
 ==================== PAGE 1 / 4 ====================
 ГОДИНА IX.
