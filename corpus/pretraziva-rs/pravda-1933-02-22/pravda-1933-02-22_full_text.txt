@@ -1,7 +1,7 @@
 # Pravda (Belgrade, Feb 22, 1933 — No. 10,162)
 # Institution: pretraziva.rs
 # Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19330222|page:1
-# Pages: 16 (100% full-issue Antigravity Vision OCR — Gemini 4 Neon & Gemini Helium)
+# Pages: 16 (Schema v1.1 — Full-issue Multimodal Vision OCR)
 
 ==================== PAGE 1 / 16 ====================
 ПОШТАРИНА ПЛАЋЕНА У ГОТОВУ | ЦЕНА 1 ДИНАР

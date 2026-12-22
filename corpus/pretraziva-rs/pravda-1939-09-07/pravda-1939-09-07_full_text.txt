@@ -1,7 +1,7 @@
 # Pravda (Belgrade, Sep 7, 1939)
 # Institution: pretraziva.rs
 # Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:UB_00042_19390907|page:1
-# Pages: 10 (100% full-issue Antigravity Vision OCR — Gemini Helium High)
+# Pages: 10 (Schema v1.1 — Full-issue Multimodal Vision OCR)
 
 ==================== PAGE 1 / 10 ====================
 ПРАВДА

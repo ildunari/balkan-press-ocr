@@ -1,61 +1,70 @@
-# Data Schema & File Formats
+# Data Schema (v1.1) & File Formats
 
-Every issue in this repository is delivered in **three synchronized formats** so
-digital libraries, full-text search indexes, and human readers can ingest whichever
-layer best fits their infrastructure.
+Every issue in this repository is delivered in synchronized plain-text, structured
+JSON, and searchable Unicode PDF formats, backed by strict automated verification in
+[`scripts/verify_corpus.py`](../scripts/verify_corpus.py).
 
 ---
 
-## Directory & Naming Convention
+## Canonical Issue Naming
 
-Canonical issue slugs follow `<publication>-<YYYY>-<MM>-<DD>` (using the printed
-issue date; Old Style Julian dates for pre-1919 issues are noted in `title`):
+Slugs follow `<publication>-<YYYY>-<MM>-<DD>` based on the printed masthead date
+(Julian Old Style dates for pre-1919 issues are noted in `title`):
 
-| Prefix | Publication | Origin | Primary Script |
+| Prefix | Publication | Institution | Script (`script_iso`) |
 |---|---|---|---|
-| `gc-` | *Глас Црногорца* (*Glas Crnogorca*) | Cetinje (`dlib.me`) | Serbian Cyrillic |
-| `sm-` | *Слободна мисао* (*Slobodna misao*) | Nikšić (`dlib.me`) | Serbian Cyrillic |
-| `zeta-` | *Зета* (*Zeta*) | Podgorica (`dlib.me`) | Serbian Cyrillic |
-| `bn-` | *Beogradske novine* | Belgrade (`pretraziva.rs`) | Latin (Serbian/Croatian) |
-| `mn-` | *Мале новине* (*Male novine*) | Belgrade (`pretraziva.rs`) | Serbian Cyrillic |
-| `ns-` | *Народна скупштина* (*Narodna skupština*) | Belgrade (`pretraziva.rs`) | Serbian Cyrillic |
-| `pg-` | *Полицијски гласник* (*Policijski glasnik*) | Belgrade (`pretraziva.rs`) | Serbian Cyrillic |
-| `pravda-` | *Правда* (*Pravda*) | Belgrade & Thessaloniki (`pretraziva.rs`) | Serbian Cyrillic |
-| `tezak-` | *Тежак* (*Težak*) | Belgrade (`pretraziva.rs`) | Serbian Cyrillic |
-| `vreme-` | *Време* (*Vreme*) | Belgrade (`pretraziva.rs`) | Serbian Cyrillic |
+| `gc-` | *Глас Црногорца* (*Glas Crnogorca*) | `dlib.me` | `Cyrl` |
+| `sm-` | *Слободна мисао* (*Slobodna misao*) | `dlib.me` | `Cyrl` |
+| `zeta-` | *Зета* (*Zeta*) | `dlib.me` | `Cyrl` |
+| `bn-` | *Beogradske novine* (1916–1917) | `pretraziva.rs` | `Latn` |
+| `mn-` | *Мале новине* (*Male novine*) | `pretraziva.rs` | `Cyrl` |
+| `ns-` | *Народна скупштина* (*Narodna skupština*) | `pretraziva.rs` | `Cyrl` |
+| `pg-` | *Полицијски гласник* (*Policijski glasnik*) | `pretraziva.rs` | `Cyrl` |
+| `pravda-` | *Правда* (*Pravda*, Belgrade & Thessaloniki) | `pretraziva.rs` | `Cyrl` |
+| `tezak-` | *Тежак* (*Težak*) | `pretraziva.rs` | `Cyrl` |
+| `vreme-` | *Време* (*Vreme*) | `pretraziva.rs` | `Cyrl` |
 
 ---
 
 ## 1. Plain UTF-8 Text (`<slug>_full_text.txt`)
 
 - **Encoding:** UTF-8 (no BOM), LF line endings.
-- **Structure:** Metadata header lines prefixed with `#`, followed by explicit page
-  dividers (`==================== PAGE N / TOTAL ====================`) and the clean
-  column-ordered `normalized_cyrillic` (or normalized Latin for 1916–1917 *Beogradske
-  novine*) text of each page.
-- **Best for:** `ripgrep`/full-text indexing, Solr/Elasticsearch ingestion, corpus linguistics.
+- **Contents:** Metadata header lines (`# ...`), explicit page delimiters
+  (`==================== PAGE N / TOTAL ====================`), and clean
+  column-ordered `text_normalized` text (or `[Blank verso page]` for genuine blank
+  verso pages such as `tezak-1911-09-30` page 10).
 
 ---
 
-## 2. Structured Archival JSON (`<slug>_ocr.json`)
+## 2. Structured Archival JSON (`<slug>_ocr.json`, Schema `1.1`)
 
 ```json
 {
+  "schema_version": "1.1",
   "slug": "sm-1933-08-06",
-  "model": "gemini-helium-high",
   "institution": "dlib.me",
   "title": "Slobodna misao (Nikšić, Aug 6, 1933 — No. 29)",
+  "models": ["gemini-helium-high"],
+  "model": "gemini-helium-high",
+  "script": "Serbian Cyrillic",
+  "script_iso": "Cyrl",
   "source_url": "https://www.dlib.me/fajlovi/p1gnhkftme1nui17h5hgk18pqca35.pdf",
   "page_count": 6,
-  "pages_ocrd": 6,
+  "text_pages": 6,
+  "blank_pages": 0,
   "pages": [
     {
       "page": 1,
+      "page_status": "text",
+      "model": "gemini-helium-high",
       "script": "Serbian Cyrillic",
+      "script_iso": "Cyrl",
       "columns": 5,
-      "headings": ["Питање овогодишњег извоза", "..."],
-      "full_text_cyrillic": "Verbatim text preserving original spelling/hyphenation...",
-      "normalized_cyrillic": "Dehyphenated, searchable modern Unicode text...",
+      "headings": ["Питање овогодишњег извоза"],
+      "text_verbatim": "Original diplomatic transcription...",
+      "text_normalized": "Dehyphenated, dialect-faithful searchable text...",
+      "full_text_cyrillic": "(backward-compatible alias of text_verbatim)",
+      "normalized_cyrillic": "(backward-compatible alias of text_normalized)",
       "named_entities": {
         "people": ["..."],
         "places": ["..."],
@@ -63,54 +72,64 @@ issue date; Old Style Julian dates for pre-1919 issues are noted in `title`):
         "units_orgs": ["..."]
       },
       "notable_ocr_fixes": [
-        "Baseline mangled masthead '»миклчлЈ' -> 'СЛОБОДНА МИСАО'"
+        { "note": "Baseline mangled masthead '»миклчлЈ' -> 'СЛОБОДНА МИСАО'" }
       ],
+      "baseline_status": "available",
       "baseline_old_ocr_chars": 13915
     }
   ],
   "stats": [
     {
       "page": 1,
+      "baseline_status": "available",
       "old_chars": 13915,
-      "new_chars": 13681,
-      "cer_approx": 0.71,
-      "wer_approx": 0.78,
-      "word_recall": 0.77,
-      "garbled_old_pct": 0.36,
-      "garbled_new_pct": 0.0,
+      "new_chars": 13655,
       "old_words": 2310,
-      "new_words": 2295,
+      "new_words": 2274,
+      "char_edits": 9812,
+      "word_edits": 2150,
+      "char_disagreement": 0.72,
+      "word_disagreement": 0.94,
+      "word_overlap_recall": 0.77,
+      "word_overlap_f1": 0.76,
+      "baseline_mixed_or_alnum_pct": 0.36,
+      "new_mixed_or_alnum_pct": 0.0,
+      "new_russian_orthography_tokens": 0,
       "notable_fixes_count": 9
     }
   ]
 }
 ```
 
-> **Schema note:** The field names `full_text_cyrillic` and `normalized_cyrillic` are kept
-> uniform across all 40 issues for drop-in parser compatibility. Check each page's `"script"`
-> field (`"Serbian Cyrillic"` vs. `"Latin (Serbian/Croatian)"`) to identify Latin-script
-> issues.
+### Key Schema `1.1` Guarantees
+- **`script_iso`:** Standard ISO 15924 code (`Cyrl`, `Latn`, or `Zyyy` for blank
+  pages), verified directly against the Unicode code points in the page text.
+- **`baseline_status`:** Explicitly distinguishes `"available"` (legacy text
+  present), `"confirmed_empty"` (verified 0-byte PDF text layer on `gc-1875-04-28`),
+  and `"not_audited"` (Belgrade `pretraziva.rs` issues where live baseline was not
+  audited programmatically).
+- **`notable_ocr_fixes`:** Every entry is a uniform JSON object (never mixed raw
+  strings and dicts).
+- **Entity count distinction:** `stats/catalog.json` reports both
+  `sum_issue_unique_people` (sum of deduplicated lists per issue) and
+  `sum_page_people_entries` (raw page-level list length) so neither is mistaken for
+  verified entity mentions.
 
 ---
 
 ## 3. Searchable Unicode PDF (`<slug>_searchable.pdf` — GitHub Releases)
 
-To keep Git clones fast and lightweight, the 40 full-resolution searchable PDFs
-(**346 MB uncompressed / 274 MB zipped**) are published as direct-download assets on
-the [GitHub Releases](https://github.com/ildunari/balkan-press-ocr/releases) page.
+Published as direct ZIP assets on [GitHub Releases](https://github.com/ildunari/balkan-press-ocr/releases/latest)
+and built with [`scripts/export_pdf.py`](../scripts/export_pdf.py):
 
-- **Visual layer:** High-resolution archival page scan rendered cleanly at 150 DPI.
-- **Text layer:** Invisible (`PDF TextRenderMode 3`) Unicode `DejaVuSans` font layer
-  containing the complete normalized page text, verified with `pdftotext` so browser
-  `Ctrl+F`, desktop PDF viewers, and digital library search indexers work out of the box.
-
----
-
-## 4. Master Catalogs (`stats/`)
-
-- [`stats/catalog.json`](../stats/catalog.json) — Complete machine-readable summary and
-  per-issue metrics for all 40 issues.
-- [`stats/catalog.csv`](../stats/catalog.csv) — Flat spreadsheet-ready table (Excel /
-  LibreOffice / Pandas compatible).
-- [`stats/notable_fixes.json`](../stats/notable_fixes.json) — All **1,318** logged
-  baseline OCR corrections, original compositor typos, and physical scan annotations.
+- **Image layer:** 150 DPI archival JPEG (~1,650 px tall) — intended for compact
+  distribution, not master archival preservation.
+- **Text layer:** Synthetic **page-level** invisible `DejaVuSans` Unicode text
+  overlay (`PDF TextRenderMode 3`), wrapped on whole words and binary-searched to
+  fit inside 24-pt page margins with **~100% `pdftotext` extraction recovery** and
+  **0 out-of-bounds words**.
+- **Spatial limitation:** Because this layer is page-level (not word-coordinate
+  positioned), it enables reliable desktop `Ctrl+F` and full-text extraction, **not**
+  in-place hit highlighting on scanned words. For word-level viewer highlighting
+  (e.g. `Bnl Viewer` / Apache Solr), see [`scripts/align_alto.py`](../scripts/align_alto.py)
+  and [`docs/CONTRIBUTING_BACK.md`](CONTRIBUTING_BACK.md).

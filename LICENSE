@@ -1,31 +1,38 @@
-# Dual License — Public Domain Corpus + MIT Documentation/Tooling
+# Dual License — Contributor Text/Data (CC0 1.0) + Scripts/Docs (MIT)
 
-## 1. Newspaper Transcriptions, OCR Layers, Searchable PDFs, and Audit Data — CC0 1.0 Universal
+## 1. Contributor-Created Transcriptions, Metadata & Audit Tables — CC0 1.0 Universal
 
-All historical newspapers in this corpus were published in Montenegro and Serbia
-between **1875 and 1940** and are in the public domain. The Unicode transcriptions,
-embedded PDF text layers, named-entity indexes, and quantitative OCR audit tables
-produced by this project are dedicated to the public domain under the
-**Creative Commons CC0 1.0 Universal Public Domain Dedication**:
+To the extent possible under law, the contributor has waived all copyright and
+related or neighboring rights **that the contributor holds** in the newly created
+transcriptions, JSON structured annotations, entity extractions, and quantitative
+audit tables under `corpus/` and `stats/`, dedicating those contributions to the
+public domain under **CC0 1.0 Universal**:
 
 https://creativecommons.org/publicdomain/zero/1.0/
 
-To the extent possible under law, the contributor has waived all copyright and
-related or neighboring rights to the transcribed text, JSON datasets, and PDF text
-layers in `corpus/`, `stats/`, and attached GitHub Releases. Libraries, archives,
-researchers, and developers may copy, modify, ingest, and redistribute them freely
-without restriction or permission.
+### Important Rights & Attribution Notice (Third-Party Materials)
 
-Attribution to the original digitizing institutions — the **National Library of
-Montenegro "Đurđe Crnojević"** (`dlib.me`) and the **University Library "Svetozar
-Marković"** (`pretraziva.rs` / `istorijskenovine.unilib.rs`) — is strongly
-encouraged whenever republishing scans or derived editions.
+- **Original Digitized Scans:** This CC0 dedication applies **only** to the
+  contributor-created text layers, metadata, and scripts. It does **not** alter or
+  supersede the rights or reuse terms of the original digitized newspaper scans,
+  which belong to the collections of:
+  - **National Library of Montenegro "Đurđe Crnojević"** (`dlib.me` — note some
+    scans carry visible institutional watermarks)
+  - **University Library "Svetozar Marković", Belgrade** (`pretraziva.rs` /
+    `istorijskenovine.unilib.rs`)
+  - **National Library of Serbia** (for issues bearing `NLS_` catalog identifiers
+    such as *Beogradske novine* 1916–1917, where applicable)
+- **Signed 1920s–1940 Articles:** While 19th-century and WWI-era official press is
+  broadly in the public domain, individual signed articles, feuilletons, or literary
+  pieces published in the 1920s–1940 may remain subject to residual authorial
+  copyright (`life + 70 years`) in some jurisdictions. Downstream republishers are
+  responsible for confirming copyright clearance for specific signed works.
 
 ---
 
-## 2. Verification Scripts and Documentation — MIT License
+## 2. Verification, Export, Alignment & Cost Scripts + Documentation — MIT License
 
-Copyright (c) 2026 Balkan Historical Press OCR Project
+Copyright (c) 2026 Kosta Milovanović / Balkan Historical Press OCR Project
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -1,94 +1,115 @@
-# Vision OCR Methodology & Quality Assurance Pipeline
+# Vision OCR Methodology, Deterministic QA & Changelog
 
-Historical Balkan broadsheets (1875–1940) are notoriously difficult for classical
-layout-segmentation and OCR engines (such as legacy FineReader / Tesseract pipelines).
-This repository documents and delivers an end-to-end **full-issue Vision OCR** pipeline
-designed specifically for dense 19th- and early-20th-century Serbian and Montenegrin
-press.
+## Origin & Context
 
----
+This workflow was originally built by **Kosta Milovanović** (PhD candidate in
+Biomedical Engineering at Brown University) while mapping historical Balkan villages,
+migrations, and primary press records. Existing automated OCR on several 1875–1940
+Montenegrin and Serbian newspapers missed or scrambled key place names, personal
+names, and multi-column layouts.
 
-## Why Classical OCR Fails on Historical Balkan Press
-
-Direct comparison of embedded baseline OCR layers across **19 Montenegrin issues
-(98 pages)** on `dlib.me` revealed four systemic failure modes:
-
-1. **Zero-byte / completely missing text layers:** Early broadsheets such as
-   *Glas Crnogorca* (Apr 28, 1875 OS) and WWI *Beogradske novine* (Feb 29, 1916)
-   had **0 bytes** of searchable text across entire issues.
-2. **Multi-column horizontal splicing:** 4-, 5-, and 6-column broadsheets with thin
-   column rules and bottom-of-page *podlistak* / *listak* feuilletons are frequently
-   read horizontally across column boundaries, scrambling every sentence and producing
-   a **64.9% mean sequence CER** and **71.4% mean sequence WER** even when individual
-   words are recognizable.
-3. **Script & alphabet confusion (Russian/Latin leakage):** Serbian Cyrillic glyphs
-   (`ђ`, `ј`, `љ`, `њ`, `ћ`, `џ`) and worn lead type are systematically misread into
-   non-Serbian Russian letters (`ы`, `э`, `ъ`, `ё`, `щ`, `й`), Latin homoglyphs, or
-   digits (`СЛОБОДНА МИСАО` → `ихатзт`, `ПРОСВЈЕТНЕ РЕФОРМЕ` → `0Р0С8ЈЕШ РЕФбРМЕ`).
-4. **Collapsed display type, mastheads, tables, and obituaries:** Large serif
-   mastheads, rotated advertisements, financial balance sheets, parliamentary roll-calls,
-   and black-bordered obituaries (*čitulje*) are frequently dropped or mangled into
-   unsearchable noise — erasing the exact personal names and village names historians
-   and genealogists search for.
+Because the underlying workflow was run via a student **Google Antigravity**
+subscription (providing access to **Gemini 4 Neon** and **Gemini Helium**, both
+strong multimodal Vision models on degraded historical documents), the resulting
+public-domain transcriptions, reproducible Python verification tools, and cost
+measurements are shared openly here so digital libraries and researchers can inspect,
+critique, and build on them freely.
 
 ---
 
-## Four-Stage Production Pipeline
+## Four-Stage Pipeline (Vision Models + Deterministic Tools)
 
-```
-Source Scan (dlib.me PDF / pretraziva.rs IIIF)
+```text
+Source Scans (dlib.me PDFs / pretraziva.rs Bnl Viewer master-page endpoint)
    │
    ▼
-[Stage 1] High-Resolution Rasterization & Baseline Extraction
-   • Render 220 DPI lossless PNGs for Vision inspection
-   • Render 150 DPI archival JPEGs for compact searchable PDF re-embedding
-   • Extract existing baseline OCR via pdftotext (where present) for quantitative audit
+[Stage 1] Rasterization & Baseline Extraction (Python / Poppler)
+   • Render working PNGs (180–220 DPI; Wave 1 capped at 2,000 px long edge)
+   • Render archival JPEGs (~150 DPI, ~1,650 px tall) for compact PDF packaging
+   • Extract legacy embedded text via `pdftotext` on `dlib.me` PDFs for comparison
    │
    ▼
-[Stage 2] Column-Sliced Multimodal Vision OCR (Dual-Layer)
-   • Inspect full-page layout to map column count, feuilletons, tables, and inset boxes
-   • Slice dense 4–6 column scans into overlapping high-resolution column crops
-   • Apply 2×–3× micro-zoom crops on worn lead type, smudged numerals, stamps, and names
-   • Produce BOTH verbatim (`full_text_cyrillic`) and searchable (`normalized_cyrillic`) layers
-   • Preserve original printed script faithfully (Serbian Cyrillic OR Croato-Serbian Latin
-     for 1916–1917 Beogradske novine — zero forced transliteration)
-   • Extract structured named entities (people, places, dates, units/organizations)
-   • Log original typesetting errors, paper tears, and baseline OCR defects
+[Stage 2] Column-Sliced Multimodal Vision OCR (Gemini 4 Neon & Gemini Helium)
+   • Full-page visual inspection to map column grid, feuilletons, tables, and insets
+   • Overlapping PIL column strips + 2×–3× micro-zoom crops on worn lead type,
+     stamps, faded numerals, and dense obituaries
+   • Dual-layer output: verbatim diplomatic (`text_verbatim`) + searchable
+     (`text_normalized`), preserving original printed script (Serbian Cyrillic OR
+     Croato-Serbian Latin on 1916–1917 Beogradske novine)
+   • Structured named-entity lists and per-page annotation of compositor typos,
+     physical tears (`[оштећено]`), and legacy OCR defects
    │
    ▼
-[Stage 3] Automated Quality Gates & Baseline Benchmarking
-   • JSON schema & complete page-coverage verification (312 / 312 pages)
-   • Mixed-script / Russian-glyph homoglyph scan (cut to 0.01%–0.04% corpus-wide)
-   • Sequence similarity (CER / WER) & bag-of-words recall vs. legacy pdftotext baseline
+[Stage 3] Deterministic Validation & Untruncated Metrics (`scripts/`)
+   • `verify_corpus.py`: strict Schema v1.1 validation, TXT↔JSON parity,
+     ISO 15924 script-vs-Unicode verification, blank-page verification, and
+     mandatory `pdftotext` extraction parity across every PDF page
+   • `metrics.py`: exact full-sequence Levenshtein character/word disagreement
+     (zero prefix truncation), multiset word overlap, and separated mixed-script
+     vs. genuine Russian-orthography diagnostics
    │
    ▼
-[Stage 4] Searchable Unicode PDF & Archival Corpus Packaging
-   • Embed invisible Unicode text layer (DejaVuSans, PDF render mode 3) over every scan
-   • Verify embedded text extraction with pdftotext spot-checks
-   • Export UTF-8 .txt, structured .json, master CSV/JSON catalog, and release ZIP bundles
+[Stage 4] Searchable PDF Packaging & ALTO Alignment Reference (`scripts/`)
+   • `export_pdf.py`: whole-word `DejaVuSans` glyph-width wrapping + binary-search
+     font fitting (1.3× leading, 24-pt margins, invisible `TextRenderMode 3`) with
+     mandatory >=99.9% `pdftotext` recovery & 0 out-of-bounds words
+   • `align_alto.py`: reference prototype showing how libraries can preserve their
+     existing master ALTO XML word coordinates while upgrading `String/@CONTENT`
 ```
 
 ---
 
-## Dual-Layer Text Philosophy
+## What Our Validation Proves — and What It Does Not Yet Prove
 
-Every page in every `*_ocr.json` file preserves two complementary text layers:
+Transparency matters to archival engineers. Here is the exact boundary of our
+validation as of **v1.0.1**:
 
-| Layer | JSON Field | Purpose |
+| Check | Status | What It Establishes |
 |---|---|---|
-| **Verbatim Diplomatic** | `full_text_cyrillic` | Preserves original historical orthography, line-break hyphenation, archaic spellings, and authentic 19th/20th-century typesetter misprints (with physical tears marked `[оштећено]` / `[?]`). |
-| **Modernized Searchable** | `normalized_cyrillic` | Dehyphenated, clean Unicode text with obvious compositor typos resolved and archaic ligatures/diacritics normalized so full-text search engines match modern queries reliably. Used for `*_full_text.txt` and embedded inside `*_searchable.pdf`. |
-
-*(Note: For Latin-script issues of 1916–1917 **Beogradske novine**, both fields retain
-the original Latin script verbatim/normalized rather than forcibly transliterating into
-Cyrillic; the page's `"script"` field explicitly records `"Latin (Serbian/Croatian)"`.)*
+| Structural, encoding, TXT↔JSON & script parity (`verify_corpus.py`) | **Verified (40/40 issues, 312/312 pages)** | Every issue is contiguous, valid UTF-8, matches its declared `Cyrl`/`Latn` script, and distinguishes 311 text-bearing pages + 1 blank verso (`tezak-1911-09-30` p. 10). |
+| PDF text-layer extraction (`export_pdf.py` + `pdftotext`) | **Verified (40/40 PDFs, 312/312 pages)** | Whole-word fitted layers recover **~100%** of non-whitespace characters with **0** out-of-bounds words across Poppler default, `-raw`, and `-layout` modes. |
+| Inter-model consistency (16-page Neon vs. Helium blind benchmark) | **Measured** | **99.03%** macro bag-of-words F1 and **3.71%** ordered token edit disagreement between two Google Vision models (`Helium` 1.75× faster). *This is inter-model agreement, not accuracy against ground truth.* |
+| Legacy `dlib.me` baseline comparison (19 issues / 98 pages) | **Measured (`metrics.py`)** | Full-sequence disagreement between `dlib.me` embedded `pdftotext` and our Vision transcript (`71.6%` char disagreement, `95.0%` word disagreement, `74.0%` multiset word overlap). *Compares two OCR systems, not human ground truth.* |
+| **Human-adjudicated ground-truth CER / WER** | **Not yet measured** | No independently double-keyed human ground-truth sample has been produced yet. A stratified 20-column human-keyed sample is the right next step before claiming an exact transcription CER. |
 
 ---
 
-## Model Benchmarking Note
+## Dual-Layer Text & Dialect Preservation
 
-A blind 16-page head-to-head benchmark across dense 5-column Cyrillic, Latin WWI
-newspaper, and 47-row Mauthausen POW tables measured **99.03% word-for-word agreement**
-across high-tier Vision OCR models while delivering a **1.75× throughput speedup** on
-high-speed multimodal passes (`~67 s/page` vs. `~117 s/page`) with improved completeness
-on illustrated ads and dense numeric tables.
+- **`text_verbatim`** (aliased as `full_text_cyrillic` for backward compatibility):
+  Preserves original printed spelling, historical orthography, and authentic
+  19th/20th-century compositor errors verbatim.
+- **`text_normalized`** (aliased as `normalized_cyrillic`): Dehyphenated, clean
+  Unicode text suitable for full-text indexing while **preserving the original
+  printed script** (Latin stays Latin; Cyrillic stays Cyrillic) and **preserving the
+  original regional dialect** (Montenegrin Ijekavian is not converted to Ekavian).
+
+---
+
+## Release Changelog
+
+### `v1.0.1` (2026-12-21 — Post-Audit Integrity Release)
+Following an independent two-model adversarial review of `v1.0.0`, this release
+fixes four critical defects openly and completely:
+1. **Fixed PDF text-layer overflow (all 40 PDFs rebuilt):** In `v1.0.0`, computing
+   line leading before 140-character slicing caused lines to extend below or past
+   the page on 286/312 pages, dropping 32.2% of words under `pdftotext` and splitting
+   11,960 words. Rebuilt all 40 PDFs with [`scripts/export_pdf.py`](../scripts/export_pdf.py)
+   (measured `DejaVuSans` whole-word wrapping + binary-search font fitting +
+   mandatory `pdftotext` verification gate: **~100% character recovery, 0 out-of-bounds words**).
+2. **Retracted false "0 bytes" baseline claim for `pretraziva.rs` (`bn-1916-02-29`):**
+   Our earlier baseline fetcher misparsed the UBSM viewer's `text` JSON object and
+   silently recorded `0`. Live re-check confirmed UBSM already has ~10,142 words for
+   `bn-1916-02-29` (~95.7% overlap with ours). Removed all unsupported "0% original
+   OCR" notes from Belgrade issues and marked Belgrade baselines honestly as
+   `not_audited`.
+3. **Fixed script & dialect regressions:** Restored `bn-1916-02-29`'s normalized
+   text, TXT, and PDF back to original **Latin script** (previously forcibly
+   transliterated to Cyrillic), restored dialect-faithful normalization on
+   `gc-1890-03-18` and `sm-1933-08-06`, and fixed 4 mislabeled Cyrillic issues in
+   `catalog.json`/`catalog.csv`.
+4. **Upgraded metrics, schema & verifier:** Replaced truncated `SequenceMatcher`
+   metrics with exact untruncated Levenshtein (`scripts/metrics.py`), upgraded all 40
+   issues to Schema `1.1` (per-page `model`, `script_iso`, `page_status`, uniform
+   `notable_ocr_fixes` objects), scrubbed 3 personal-research phrases from fix notes,
+   and replaced the shallow verifier with content-verified `scripts/verify_corpus.py`.

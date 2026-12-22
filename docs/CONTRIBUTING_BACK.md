@@ -2,58 +2,71 @@
 
 ## English
 
-All transcriptions, JSON corpora, audit tables, and searchable Unicode PDFs in this
-repository are released under **CC0 1.0 (Public Domain)** so digitizing institutions
-can adopt them immediately with zero licensing friction.
+All contributor-created transcriptions, structured JSON files, verification scripts,
+and audit datasets in this repository are released freely under **CC0 1.0** (data) /
+**MIT** (scripts) — see [`LICENSE`](../LICENSE) for third-party scan and copyright
+boundaries.
 
-### Direct Download Bundles (GitHub Releases)
+### Direct Download Bundles (`v1.0.1` — GitHub Releases)
 
 Visit the [latest GitHub Release](https://github.com/ildunari/balkan-press-ocr/releases/latest)
-to download complete institutional packages in one click:
+for unauthenticated 1-click downloads:
 
-| Archive / Institution | Bundle | Contents | Size |
+| Source Archive | Full Searchable PDF Bundle (PDF + TXT + JSON + Catalog) | Lightweight Text/JSON Bundle | Coverage |
 |---|---|---|---|
-| **dlib.me** (National Library of Montenegro) | `dlib-me-19-issues-full-searchable-pdfs.zip` | All 19 searchable Unicode PDFs + UTF-8 TXT + JSON + catalog (98 pages) | 93.5 MiB |
-| **dlib.me** (lightweight text/data only) | `dlib-me-19-issues-txt-json-stats.zip` | All 19 UTF-8 TXT + JSON + catalog (no PDFs) | 1.6 MiB |
-| **pretraziva.rs** (University Library Belgrade) | `pretraziva-rs-21-issues-full-searchable-pdfs.zip` | All 21 searchable Unicode PDFs + UTF-8 TXT + JSON + catalog (214 pages) | 180.8 MiB |
-| **pretraziva.rs** (lightweight text/data only) | `pretraziva-rs-21-issues-txt-json-stats.zip` | All 21 UTF-8 TXT + JSON + catalog (no PDFs) | 3.2 MiB |
+| **dlib.me** (National Library of Montenegro) | `dlib-me-19-issues-full-searchable-pdfs.zip` | `dlib-me-19-issues-txt-json-stats.zip` | 19 issues · 98 pp |
+| **pretraziva.rs** (University Library Belgrade) | `pretraziva-rs-21-issues-full-searchable-pdfs.zip` | `pretraziva-rs-21-issues-txt-json-stats.zip` | 21 issues · 214 pp |
 
-### Integration Options
+### Honest Integration Guidance (Especially for `Bnl Viewer` / METS-ALTO / Solr)
 
-1. **Drop-in Searchable PDF replacement:** Replace or supplement legacy PDFs directly
-   with `<slug>_searchable.pdf` (tested with `pdftotext` for full Serbian Cyrillic &
-   Croato-Serbian Latin Unicode search).
-2. **Search-index re-ingestion (Solr / Elastic / DSpace / Fedora):** Feed
-   `<slug>_full_text.txt` directly into your existing full-text index while retaining
-   your original master archival TIFF/JP2/PDF scans untouched.
-3. **Structured authority & entity enrichment:** Import `named_entities` (`people`,
-   `places`, `dates`, `units_orgs`) and `headings` from `<slug>_ocr.json` to power
-   faceted search or prosopographical indexes.
+1. **Best immediate asset — Structured Text (`*_ocr.json` / `*_full_text.txt`):**
+   - For historical scholarship and Montenegrin/Serbian dialect fidelity, prefer
+     **`text_verbatim`** for archival display and **`text_normalized`** (which
+     preserves original Latin/Cyrillic script and regional dialect while resolving
+     line-break hyphens) for full-text search indexing.
+2. **About the `*_searchable.pdf` files (Important):**
+   - As of `v1.0.1`, all 40 PDFs pass 100% whole-word `pdftotext` extraction with
+     zero clipping or out-of-bounds words.
+   - However, they embed a **page-level** invisible text layer over compact 150 DPI
+     derivative JPEGs — they do **not** include word-level `(x, y, w, h)` coordinates.
+     Accordingly, **we do not recommend replacing master library PDFs** with these
+     derivatives.
+3. **Recommended path for `pretraziva.rs` (`Bnl Viewer` + ALTO XML + Solr):**
+   - Keep the library's existing master scans and CCS docWorks / ALTO word-box
+     geometry untouched, and upgrade only `String/@CONTENT` inside ALTO XML on
+     pages where legacy OCR underperforms.
+   - [`scripts/align_alto.py`](../scripts/align_alto.py) provides an open-source
+     prototype for coordinate-preserving ALTO 4.4 alignment (anchoring Vision tokens
+     to existing word boxes via 4-gram voting + monotonic matching without ever
+     fabricating fake coordinates).
+   - If UBSM or `dlib.me` would like to test this on a single real METS/ALTO issue
+     export, we are happy to pilot it collaboratively.
+4. **Attribution question (`NLS_00014`):**
+   - The three *Beogradske novine* issues (1916–1917) carry `NLS_00014_*` identifiers.
+     If these master scans should be credited specifically to the National Library of
+     Serbia alongside UBSM, please let us know and we will update `catalog.json` and
+     `README.md` immediately.
 
 ---
 
 ## Српски / Црногорски
 
-Сви транскрипти, JSON скупови података, извештаји о квалитету и претраживи Unicode
-PDF фајлови у овом репозиторијуму објављени су под **CC0 1.0 (јавно добро)**, те их
-националне и универзитетске библиотеке, архиви и истраживачи могу слободно преузимати,
-уграђивати у своје дигиталне репозиторијуме и користити без икаквих ограничења.
+Сви транскрипти, JSON скупови података, извештаји и скрипте које је аутор израдио
+објављени су слободно под лиценцама **CC0 1.0** (подаци) и **MIT** (скрипте). Изворни
+скенови остају власништво матичних библиотека (`dlib.me`, `pretraziva.rs`, Народна
+библиотека Србије).
 
-### Како преузети комплетне пакете
+### Препоручени начин коришћења у библиотечким системима
 
-На страници [GitHub Releases](https://github.com/ildunari/balkan-press-ocr/releases/latest)
-налазе се четири спремна ZIP пакета (раздвојена по институцији — `dlib.me` и `pretraziva.rs`,
-у пуној верзији са претраживим PDF фајловима или у лаганој TXT/JSON верзији за директно
-индексирање).
-
-### Могућности уградње
-
-- **Замена или допуна PDF-а:** Фајлови `*_searchable.pdf` садрже оригинални скен са
-  уграђеним невидљивим Unicode ћириличким (односно латиничким за *Београдске новине*
-  1916–1917) текстуалним слојем, провереним помоћу `pdftotext`.
-- **Директно реиндексирање претраге:** Фајлови `*_full_text.txt` дају чист, по
-  ступцима уређен UTF-8 текст по страницама, спреман за увоз у постојеће системе
-  претраге без мењања изворних скенова.
-- **Претрага по ентитетима:** Сваки `*_ocr.json` садржи оба слоја текста (изворни и
-  савремено нормализовани), наслове чланака и извучене спискове личности, места, датума
-  и установа.
+- **За пуну претрагу и анализу:** Најкориснији су структурисани фајлови `*_ocr.json`
+  (са оба слоја: изворни `text_verbatim` и нормализовани `text_normalized`, уз
+  очувано изворно писмо и наречје) и чисти `*_full_text.txt`.
+- **О претраживим PDF фајловима (`v1.0.1`):** Свих 40 PDF фајлова у издању `v1.0.1`
+  исправно враћа ~100% текста преко `pdftotext` без одсецања, али текстуални слој је
+  постављен на **нивоу странице** (без координата појединачних речи) преко смањених
+  150 DPI копија скена. Због тога **не препоручујемо** да ови PDF-ови замене
+  библиотечке мастер PDF фајлове.
+- **ALTO XML за `Bnl Viewer` / Solr:** За системе са означавањем погодака на слици
+  (као што је `istorijskenovine.unilib.rs`), прави пут је задржавање постојећих
+  ALTO координата речи уз замену само препознатог текста (`String/@CONTENT`).
+  Отворени прототип налази се у [`scripts/align_alto.py`](../scripts/align_alto.py).

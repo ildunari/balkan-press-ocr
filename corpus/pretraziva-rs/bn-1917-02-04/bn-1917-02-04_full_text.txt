@@ -1,7 +1,7 @@
 # Beogradske novine (Belgrade, Feb 4, 1917)
 # Institution: pretraziva.rs
 # Source URL: https://istorijskenovine.unilib.rs/view/index.html#panel:pp|issue:NLS_00014_19170204|page:1
-# Pages: 6 (100% full-issue Antigravity Vision OCR — Gemini Helium High)
+# Pages: 6 (Schema v1.1 — Full-issue Multimodal Vision OCR)
 
 ==================== PAGE 1 / 6 ====================
 Beogradske Novine
