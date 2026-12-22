@@ -1,5 +1,7 @@
 # Quantitative Baseline Comparison & OCR Audit Report (v1.1.0)
 
+🌐 **Language / Језик:** **English** | [Српски (ћирилица)](sr/OCR_AUDIT_REPORT.md) | [Back to README](../README.md)
+
 ![Untruncated Full-Sequence Baseline Comparison — dlib.me](../assets/dlib-ocr-audit.png)
 
 ## Executive Summary

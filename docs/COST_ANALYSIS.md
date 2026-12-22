@@ -1,5 +1,7 @@
 # API Cost Analysis & Library-Scale Economics
 
+🌐 **Language / Језик:** **English** | [Српски (ћирилица)](sr/COST_ANALYSIS.md) | [Back to README](../README.md)
+
 A candid question any digital library faces when evaluating multimodal Vision LLMs
 for historical newspapers is **cost**: what works smoothly on 40 issues can easily
 become prohibitive across hundreds of thousands of pages unless the architecture is

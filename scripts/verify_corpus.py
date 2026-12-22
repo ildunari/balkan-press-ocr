@@ -598,16 +598,17 @@ def verify_corpus(root: Path = ROOT, pdf_dir: Optional[Path] = None) -> Tuple[bo
             elif rfp not in expected_corpus_files and rfp not in allowed_readmes:
                 errors.append(f"Unexpected untracked/unindexed file inside corpus/: {fp.relative_to(root)}")
 
-    # Privacy check across docs, stats, and corpus READMEs
+    # Privacy check across docs (EN + SR), stats, and corpus READMEs
     privacy_targets = [
         root / "README.md",
+        root / "README.sr.md",
         root / "LICENSE",
         fixes_path,
         catalog_path,
         csv_path,
         corpus_root / "dlib-me" / "README.md",
         corpus_root / "pretraziva-rs" / "README.md",
-        *list((root / "docs").glob("*.md")),
+        *list((root / "docs").rglob("*.md")),
     ]
     for fp in privacy_targets:
         if fp.exists():

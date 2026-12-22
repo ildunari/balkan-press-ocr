@@ -1,6 +1,6 @@
 # Balkan Historical Press — Open Vision OCR Corpus & Library Toolkit (1875–1940)
 
-**Отворени OCR корпус и библиотечки алати за историјску штампу Србије и Црне Горе (1875–1940)**
+🌐 **Language / Језик:** **English** | [Српски (ћирилица)](README.sr.md)
 
 [![Data License: CC0-1.0](https://img.shields.io/badge/Text%20%26%20Data-CC0%201.0-047857.svg)](LICENSE)
 [![Code License: MIT](https://img.shields.io/badge/Scripts%20%26%20Docs-MIT-1D4ED8.svg)](LICENSE)
@@ -83,12 +83,13 @@ Direct untruncated comparison (`scripts/metrics.py`) against legacy embedded
 
 ```text
 balkan-press-ocr/
-├── README.md                      # Overview (EN / SR), downloads, visuals & structure
+├── README.md                      # Overview (English)
+├── README.sr.md                   # Преглед на српском (Serbian Cyrillic README)
 ├── LICENSE                        # CC0 1.0 (contributor text/data) + MIT (scripts/docs)
 ├── requirements.txt               # Optional deps for PDF/rapidfuzz/pytest (core verifier is stdlib-only)
 ├── .github/workflows/ci.yml       # CI: bare-Python stdlib verifier + full pytest regression suite
 ├── assets/                        # High-DPI PNG charts (verified for v1.1.0)
-├── docs/
+├── docs/                          # English docs (+ docs/sr/ full Serbian translations)
 │   ├── METHODOLOGY.md             # Pipeline, validation boundaries & v1.1.0 changelog
 │   ├── OCR_AUDIT_REPORT.md        # Untruncated baseline comparison & search-gain summary
 │   ├── COST_ANALYSIS.md           # Exact measured token receipts + library Batch/hybrid model
@@ -128,19 +129,8 @@ pytest -v tests/
 
 ---
 
-## О пројекту (Српски / Црногорски)
+## Верзија на српском (Serbian Version)
 
-Овај отворени репозиторијум обједињује двослојне Unicode транскрипте
-(`text_verbatim` + `text_normalized` уз очувано изворно писмо и наречје),
-структурисане JSON фајлове, отворене Python алате за проверу, тријажу, евалуацију и
-**ин-плејс измену ALTO XML фајлова без промене структуре (`scripts/alto_rewrite.py`)**,
-као и претраживе PDF фајлове (`v1.1.0`) за **40 целих бројева (311 текстуалних
-страница + 1 празна полеђина, 621.200 речи)** историјске штампе Црне Горе (`dlib.me`)
-и Србије (`pretraziva.rs`, 58 страница Gemini 4 Neon / 156 страница Gemini Helium) из
-периода **1875–1940. године**.
-
-Текстови и подаци које је аутор израдио објављени су под **CC0 1.0**, а скрипте под
-**MIT** лиценцом (види [`LICENSE`](LICENSE) за права изворних скенова). Водич за
-библиотеке и ALTO XML уклапање налази се у
-[`docs/CONTRIBUTING_BACK.md`](docs/CONTRIBUTING_BACK.md), а детаљна анализа API
-трошкова у [`docs/COST_ANALYSIS.md`](docs/COST_ANALYSIS.md).
+Комплетан преглед репозиторијума, директни линкови за преузимање и сва
+документација на српском језику (ћирилица) налазе се овде:
+**[README.sr.md](README.sr.md)** и **[docs/sr/](docs/sr/CONTRIBUTING_BACK.md)**.

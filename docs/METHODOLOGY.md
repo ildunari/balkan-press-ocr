@@ -1,5 +1,7 @@
 # Vision OCR Methodology, Deterministic QA & Changelog
 
+🌐 **Language / Језик:** **English** | [Српски (ћирилица)](sr/METHODOLOGY.md) | [Back to README](../README.md)
+
 ## Origin & Context
 
 This workflow was originally built by **Kosta Milovanović** (PhD candidate in

@@ -1,5 +1,7 @@
 # Data Schema (v1.1) & File Formats
 
+🌐 **Language / Језик:** **English** | [Српски (ћирилица)](sr/DATA_SCHEMA.md) | [Back to README](../README.md)
+
 Every issue in this repository is delivered in synchronized plain-text, structured
 JSON, and searchable Unicode PDF formats, backed by strict stdlib-only automated
 verification in [`scripts/verify_corpus.py`](../scripts/verify_corpus.py).

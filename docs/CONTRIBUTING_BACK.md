@@ -1,4 +1,6 @@
-# Guide for Digital Libraries & Archivists / Водич за библиотеке и архиве
+# Guide for Digital Libraries & Archivists
+
+🌐 **Language / Језик:** **English** | [Српски (ћирилица)](sr/CONTRIBUTING_BACK.md) | [Back to README](../README.md)
 
 ## English
 
